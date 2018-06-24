@@ -7,4 +7,4 @@ This package could also be useful for easily updating museum catalogs etc., and 
 
 Below are some examples of how to use the package. (REMEMBER! Please cite not only AmphiNom but all data resources used, including the Amphibian Species of the World).
 
-This wiki is still in progress... checkout this tutorial in the mean time:
+This wiki is still in progress... checkout this [tutorial](https://cdn.rawgit.com/hcliedtke/AmphiNom/df576f91/vignettes/AmphiNom_tutorial.html) in the mean time. 
